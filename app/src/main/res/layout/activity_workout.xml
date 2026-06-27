@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/background">
+
+    <LinearLayout
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:orientation="vertical"
+
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="💪 Today's Workout"
+            android:textSize="28sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chest + Triceps"
+            android:textSize="18sp"
+            android:textColor="@color/textSecondary"
+            android:layout_marginBottom="20dp"/>
+
+        <CheckBox
+            android:id="@+id/cbBench"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bench Press (4 × 10)"/>
+
+        <CheckBox
+            android:id="@+id/cbIncline"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Incline Bench Press (4 × 12)"/>
+
+        <CheckBox
+            android:id="@+id/cbCable"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cable Fly (3 × 15)"/>
+
+        <CheckBox
+            android:id="@+id/cbPushup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Push Ups (3 × Failure)"/>
+
+        <CheckBox
+            android:id="@+id/cbTricep"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tricep Pushdown (4 × 12)"/>
+
+        <CheckBox
+            android:id="@+id/cbExtension"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Overhead Extension (3 × 15)"/>
+
+        <Button
+            android:id="@+id/btnFinishWorkout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Finish Workout"
+            android:layout_marginTop="30dp"/>
+
+    </LinearLayout>
+
+    </ScrollView>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:menu="@menu/bottom_menu"/>
+
+</LinearLayout>
